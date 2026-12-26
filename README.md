@@ -3,7 +3,7 @@
 Currently working on Data Science and Machine Learning, focused on extracting insights from complex datasets and building machine learning models.
 
 ### 🛠️ Tech Stack & Tools
-* **Languages:** C/C++,Python,SQL
+* **Languages:** Python,SQL
 * **Data Science & ML:** Pandas, NumPy, Scikit-Learn, TensorFlow, PyTorch
 * **Data Visualization:** Matplotlib, Seaborn, Plotly
 * **Tools & Databases:** Git, GitHub, Jupyter Notebooks, mySQL
